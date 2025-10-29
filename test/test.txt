@@ -1,0 +1,1 @@
+flutter build apk --dart-define=API_BASE_URL=https://your-prod-server.com/api  --dart-define=APP_ENV=production --build-name=1.0.0 --build-number=1 --verbose
